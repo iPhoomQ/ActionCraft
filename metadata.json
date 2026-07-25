@@ -1,0 +1,6 @@
+{
+  "name": "ActionCraft",
+  "description": "Build smart control buttons that trigger mobile phone capabilities powered by Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
